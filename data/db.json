@@ -1,0 +1,88 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "admin"
+  },
+  "settings": {
+    "whatsapp_number": "6283182267321"
+  },
+  "wisata": [
+    {
+      "id": "wisata-1",
+      "nama_wisata": "Pantai Jambosag",
+      "harga": 45000,
+      "deskripsi": "Pantai dengan suasana alami, pasir putih halus, dan pepohonan rindang yang memberikan udara teduh. Sempurna untuk bersantai menikmati pemandangan laut yang menenangkan bersama keluarga.",
+      "fasilitas": ", Spot Foto, Area Parkir,",
+      "maps_link": "https://maps.google.com/?q=Pantai+Jambosag",
+      "foto": "https://assets.pikiran-rakyat.com/crop/0x0:0x0/1200x675/webp/photo/2024/05/05/4074564141.jpg"
+    },
+    {
+      "id": "wisata-2",
+      "nama_wisata": "Pantai Teluk Karang",
+      "harga": 20000,
+      "deskripsi": "Pantai eksotis dengan formasi bebatuan granit alami yang kokoh dan panorama laut yang bergradasi indah. Menawarkan ketenangan murni dan keindahan alam yang tak tertandingi.",
+      "fasilitas": "Area Santai, Spot Foto, Area Parkir",
+      "maps_link": "https://maps.google.com/?q=Pantai+Teluk+Karang",
+      "foto": "https://exotic.bangka.go.id/web/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-13.52.51.jpeg"
+    },
+    {
+      "id": "wisata-3",
+      "nama_wisata": "Pantai Rambak",
+      "harga": 75000,
+      "deskripsi": "Pantai populer destinasi wisata utama keluarga dengan bentang pasir putih yang luas dan deretan batu raksasa eksotis. Tempat wisata andalan yang ramai dikunjungi.",
+      "fasilitas": "Area Camping, Kuliner Seafood, Penginapan Sekitar Pantai, Saung",
+      "maps_link": "https://maps.google.com/?q=Pantai+Rambak",
+      "foto": "https://exotic.bangka.go.id/web/wp-content/uploads/2022/10/1665225825409-scaled.jpg"
+    },
+    {
+      "id": "wisata-4",
+      "nama_wisata": "Pantai Tuing Indah",
+      "harga": 100000,
+      "deskripsi": "Pantai alami dengan panorama batu granit khas Bangka, rimbun kelapa, dan menjadi lokasi terbaik untuk menyaksikan momen sunset matahari terbenam yang dramatis.",
+      "fasilitas": "Spot Sunset, Spot Memancing, Area Santai",
+      "maps_link": "https://maps.google.com/?q=Pantai+Tuing+Indah",
+      "foto": "https://exotic.bangka.go.id/web/wp-content/uploads/2022/10/IMG_20211017_163004-scaled.jpg"
+    }
+  ],
+  "kuliner": [
+    {
+      "id": "kuliner-1",
+      "nama_makanan": "Lempah Kuning",
+      "harga": 15000,
+      "kategori": "Seafood",
+      "deskripsi": "Kuliner khas Bangka yang memadukan seafood segar dengan kuah rempah kunyit asam yang segar, pedas, dan gurih menggugah selera.",
+      "foto": "https://i.pinimg.com/1200x/f1/6b/c2/f16bc2b2f656ae7d5042444d330722dc.jpg"
+    },
+    {
+      "id": "kuliner-2",
+      "nama_makanan": "Otak-Otak Khas Bangka",
+      "harga": 3000,
+      "kategori": "Cemilan",
+      "deskripsi": "Otak-otak ikan bakar bungkus daun pisang yang harum, disajikan dengan saus tauco/cuka merah khas Bangka yang khas manis gurih.",
+      "foto": "https://mms.img.susercontent.com/id-11134233-7r98u-lvpqbk6zwil2f9"
+    },
+    {
+      "id": "kuliner-3",
+      "nama_makanan": "Martabak Manis Bangka",
+      "harga": 30000,
+      "kategori": "Cemilan",
+      "deskripsi": "Martabak manis legendaris (hokiepan) dengan tekstur sangat lembut dan bersarang tebal, diberi mentega pilihan serta topping keju cokelat melimpah.",
+      "foto": "https://i.pinimg.com/736x/50/10/07/50100795a21e82c6fcc26ad29061f657.jpg"
+    },
+    {
+      "id": "kuliner-4",
+      "nama_makanan": "Es Jeruk Kunci Segar",
+      "harga": 10000,
+      "kategori": "Minuman",
+      "deskripsi": "Minuman jeruk alami dari perasan jeruk kunci khas Bangka yang memiliki keharuman khas dan rasa asam manis super menyegarkan ditiup angin pantai.",
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5LNa7QXdNZU0qnzSiJABDOJGnNjJ6FYaljA&s"
+    }
+  ],
+  "kendaraan": [
+  ],
+  "galeri": [
+  ],
+  "testimoni": [
+
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "VivaBangli",
+  "description": "Platform digital pariwisata Bangka Belitung untuk pemesanan kuliner, antar jemput, dan paket wisata terbaik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
